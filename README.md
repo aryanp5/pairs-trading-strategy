@@ -15,6 +15,7 @@ Pairs trading is one of the oldest statistical arbitrage ideas: find two stocks 
 ## Method
 
 | | |
+|---|---|
 | **Universe** | 48 large US stocks, 8 in each of 6 sectors (Banks, Energy, Consumer Staples, Utilities, Industrials, Healthcare), chosen in advance. Daily adjusted closes from Yahoo Finance, 2011–2024 |
 | **Rolling windows** | Choose pairs on 12 months of data (formation), trade them for the next 6 months (trading), then roll forward 6 months. 26 trading windows, 2012–2024, all out of sample |
 | **Pair selection** | Every same-sector pair (168 per window) is tested with the Engle–Granger cointegration test on log prices. Keep pairs with p < 0.05 and a mean-reversion half-life under 126 trading days; trade the 5 with the lowest p-values |
